@@ -48,8 +48,8 @@
     "Author": "Suuria",
     "Name": "Relic Tracker",
     "InternalName": "RelicTracker",
-    "AssemblyVersion": "0.0.1.7",
-    "Description": "A compact checklist for combat relic weapon stages and the independent Anemos and Elemental Armor routes.",
+    "AssemblyVersion": "0.0.2.0",
+    "Description": "A compact checklist for combat relic weapon stages, the independent Anemos and Elemental Armor routes, and the Disciple of the Hand and Land relic tools (Mastercraft, Skysteel, Resplendent and Splendorous).",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Suuria/RelicTracker",
     "IconUrl": "https://raw.githubusercontent.com/Suuria/RelicTracker/master/images/icon.png",
@@ -58,15 +58,18 @@
       "weapons",
       "armor",
       "eureka",
+      "tools",
+      "crafting",
+      "gathering",
       "tracker",
       "checklist"
     ],
     "DalamudApiLevel": 15,
-    "Punchline": "Track FFXIV relic weapons and Eureka armor across jobs.",
+    "Punchline": "Track FFXIV relic weapons, Eureka armor and relic tools across jobs.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://suuria.github.io/plugins/RelicTracker/latest.zip",
     "DownloadLinkUpdate": "https://suuria.github.io/plugins/RelicTracker/latest.zip",
-    "LastUpdate": "1794517406"
+    "LastUpdate": "1796169538"
   }
 ]
