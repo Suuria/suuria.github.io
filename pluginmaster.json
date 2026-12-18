@@ -71,5 +71,30 @@
     "DownloadLinkInstall": "https://suuria.github.io/plugins/RelicTracker/latest.zip",
     "DownloadLinkUpdate": "https://suuria.github.io/plugins/RelicTracker/latest.zip",
     "LastUpdate": "1796169538"
+  },
+  {
+    "Author": "Suuria",
+    "Name": "VoyageLog",
+    "InternalName": "VoyageLog",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "VoyageLog records every Ocean Fishing voyage automatically: route, the three stops with time of day, weather, Eorzea and real time, every catch (NQ/HQ, points, spectral), missions, bonus percentages and the final leaderboard. Includes a live cockpit while on board, a full timeline per voyage, statistics per route and CSV export.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Suuria/VoyageLog",
+    "IconUrl": "https://raw.githubusercontent.com/Suuria/VoyageLog/main/images/icon.png",
+    "Tags": [
+      "fishing",
+      "ocean fishing",
+      "voyage",
+      "tracker",
+      "statistics",
+      "leaderboard"
+    ],
+    "DalamudApiLevel": 15,
+    "Punchline": "Tracks your Ocean Fishing voyages: route, stops, weather, catches, points, bonuses and leaderboard.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://suuria.github.io/plugins/VoyageLog/latest.zip",
+    "DownloadLinkUpdate": "https://suuria.github.io/plugins/VoyageLog/latest.zip",
+    "LastUpdate": "1797598048"
   }
 ]
