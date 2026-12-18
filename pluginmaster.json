@@ -80,7 +80,7 @@
     "Description": "VoyageLog records every Ocean Fishing voyage automatically: route, the three stops with time of day, weather, Eorzea and real time, every catch (NQ/HQ, points, spectral), missions, bonus percentages and the final leaderboard. Includes a live cockpit while on board, a full timeline per voyage, statistics per route and CSV export.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Suuria/VoyageLog",
-    "IconUrl": "https://raw.githubusercontent.com/Suuria/VoyageLog/main/images/icon.png",
+    "IconUrl": "https://suuria.github.io/plugins/VoyageLog/icon.png",
     "Tags": [
       "fishing",
       "ocean fishing",
@@ -95,6 +95,6 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://suuria.github.io/plugins/VoyageLog/latest.zip",
     "DownloadLinkUpdate": "https://suuria.github.io/plugins/VoyageLog/latest.zip",
-    "LastUpdate": "1797598048"
+    "LastUpdate": "1797598696"
   }
 ]
